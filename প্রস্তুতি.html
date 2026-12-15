@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>প্রস্তুতি — স্মার্ট উপায়ে পরীক্ষার প্রস্তুতি</title>
+<meta name="claude:search" content="প্রস্তুতি নামের বাংলা ল্যান্ডিং পেজ। গেমের মতো মজার ও নিজের গতিতে পরীক্ষার প্রস্তুতির অ্যাপের পরিচিতি। ডানদিকে অ্যানিমেটেড আইফোন মকআপে বিষয়ভিত্তিক বই। সাদা-নীল ও ডার্ক-নীল থিম, থিম টগল আছে। প্রোফাইল ও প্রগ্রেস রিপোর্ট, সাপ্তাহিক লিডারবোর্ড এবং এআই টিউটরের তিনটি আলাদা সেকশনও আছে। নিচে গ্লাস ডিজাইনের কোর্স সেকশনে শিক্ষাকেন্দ্র ও কোর্সের কার্ড দেখা যায়। শেষে অনলাইন সেকশনে কুইজ অনুশীলনের গ্রাফ ও এআই চ্যাটের প্রিভিউ আছে। শেষে শিক্ষার্থীদের ফিডব্যাকের স্লাইডিং কার্ড আছে।">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;700;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#fafbff;--bg2:#e9f0ff;--surface:#fff;--ink:#12181d;--muted:#6f5d62;--line:#d9e2f0;
+  --red:#1d5fe1;--red2:#5a88ff;--redd:#0f48b0;--on-red:#fff;--shadow:0 20px 50px -20px #1d5fe155;
+  --scr:#f5f8ff;--scr-card:#fff;--scr-ink:#141d2a;--blob:#5a88ff40;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0d0e;--bg2:#0d192a;--surface:#14171a;--ink:#eff3fb;--muted:#9ba6b4;--line:#262d33;--red:#3d7dff;--red2:#6b81ff;--redd:#1856c4;--shadow:0 20px 50px -20px #3d7dff66;--scr:#0f1214;--scr-card:#211a1c;--scr-ink:#eff3fb;--blob:#3d7dff40}}
+:root[data-theme="dark"]{--bg:#0b0d0e;--bg2:#0d192a;--surface:#14171a;--ink:#eff3fb;--muted:#9ba6b4;--line:#262d33;--red:#3d7dff;--red2:#6b81ff;--redd:#1856c4;--shadow:0 20px 50px -20px #3d7dff66;--scr:#0f1214;--scr-card:#211a1c;--scr-ink:#eff3fb;--blob:#3d7dff40}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:"Hind Siliguri",system-ui,sans-serif;color:var(--ink);background:radial-gradient(900px 600px at 85% 40%,var(--bg2),transparent 70%),var(--bg);min-height:100vh;overflow-x:hidden;transition:background .4s,color .4s}
+.wrap{max-width:1240px;margin:0 auto;padding:0 36px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;animation:fade .8s both}
+.logo{display:flex;align-items:center;gap:10px;font:800 32px/1 "Baloo Da 2"}
+.logo i{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--red2),var(--redd));display:grid;place-items:center;color:#fff;font-style:normal;font-size:22px;box-shadow:var(--shadow)}
+.links{display:flex;gap:34px;font-weight:500;color:var(--muted)}
+.links a{color:inherit;text-decoration:none;transition:.2s}.links a:hover{color:var(--red)}
+.right{display:flex;gap:12px;align-items:center}
+.tg{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:.3s}
+.tg:hover{transform:rotate(20deg);border-color:var(--red)}
+.tg svg{width:21px;height:21px}.sun{display:none}
+:root[data-theme="dark"] .sun{display:block}:root[data-theme="dark"] .moon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sun{display:block}:root:not([data-theme="light"]) .moon{display:none}}
+.login{height:46px;padding:0 26px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 16px "Hind Siliguri";cursor:pointer;transition:.25s}
+.login:hover{border-color:var(--red);color:var(--red)}
+main{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;min-height:calc(100vh - 100px);padding:20px 0 70px}
+.tag{display:inline-flex;gap:8px;align-items:center;padding:7px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:14.5px;font-weight:500;color:var(--muted);animation:rise .8s .1s both}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #1d5fe125;animation:blink 2s infinite}
+h1{font:800 clamp(38px,5vw,66px)/1.28 "Baloo Da 2";margin:22px 0 20px;letter-spacing:-1px;animation:rise .9s .2s both}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--red),var(--red2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:19px;line-height:1.95;color:var(--muted);max-width:540px;margin:0 0 34px;animation:rise .9s .35s both}
+.btns{display:flex;gap:14px;flex-wrap:wrap;animation:rise .9s .5s both}
+.btn{font:700 19px "Baloo Da 2";height:58px;padding:0 38px;border-radius:16px;cursor:pointer;border:1px solid transparent;transition:.25s}
+.p{background:linear-gradient(135deg,var(--red2),var(--red) 50%,var(--redd));color:#fff;box-shadow:var(--shadow)}
+.p:hover{transform:translateY(-3px);filter:brightness(1.07)}.p:active{transform:translateY(1px)}
+.s{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.s:hover{transform:translateY(-3px);border-color:var(--red);color:var(--red)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;animation:rise .9s .65s both}
+.chips span{font-size:14.5px;padding:8px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.chips span::before{content:"✓ ";color:var(--red);font-weight:700}
+
+.stage{position:relative;height:660px;display:grid;place-items:center;perspective:1500px}
+.blob{position:absolute;width:440px;height:440px;border-radius:44% 56% 52% 48%;background:linear-gradient(135deg,var(--red2),var(--redd));opacity:.9;filter:blur(2px);animation:morph 9s ease-in-out infinite,fade 1s .3s both;box-shadow:var(--shadow)}
+.ring{position:absolute;width:540px;height:540px;border-radius:50%;border:1.5px dashed var(--red);opacity:.3;animation:spin 40s linear infinite}
+.pw{animation:pop 1.3s .5s cubic-bezier(.2,1.5,.35,1) both;transform-origin:50% 85%;position:relative}
+.pf{animation:float 6s 2s ease-in-out infinite}
+.phone{position:relative;width:296px;height:612px;border-radius:50px;padding:11px;background:linear-gradient(145deg,#4a4a52,#0b0b0e 40%,#303038);box-shadow:0 0 0 2px #66666e inset,0 50px 70px -20px #000a;transform:rotateY(-9deg) rotateX(3deg)}
+.phone::before,.phone::after{content:"";position:absolute;width:4px;background:#34343b;border-radius:3px}
+.phone::before{left:-4px;top:125px;height:52px;box-shadow:0 68px #34343b}.phone::after{right:-4px;top:165px;height:82px}
+.screen{position:relative;height:100%;border-radius:40px;overflow:hidden;background:var(--scr);color:var(--scr-ink);transition:background .4s,color .4s}
+.island{position:absolute;top:11px;left:50%;width:94px;height:27px;border-radius:20px;background:#000;transform:translateX(-50%);z-index:5;animation:isl 4s 2.4s ease-in-out infinite}
+.status{position:absolute;inset:0 0 auto 0;height:50px;padding:15px 26px 0 30px;display:flex;justify-content:space-between;font:600 15px "Hind Siliguri";z-index:4}
+.status .r{display:flex;gap:6px;align-items:center;margin-top:3px}.status svg{fill:currentColor}
+.content{padding:56px 14px 70px;height:100%;overflow:hidden}
+.hi{font-size:11.5px;color:var(--muted);margin:0 4px;animation:rise .6s 1.4s both}
+.sec{font:800 19px "Baloo Da 2";margin:0 4px 10px;animation:rise .6s 1.5s both}
+.search{display:flex;gap:8px;background:var(--scr-card);border:1px solid var(--line);border-radius:13px;padding:9px 12px;font-size:12px;color:var(--muted);margin-bottom:14px;animation:rise .6s 1.55s both}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.book{position:relative;aspect-ratio:1/1.1;border-radius:15px;padding:11px;color:#fff;overflow:hidden;box-shadow:0 8px 16px -6px #0006;opacity:0;animation:book .6s cubic-bezier(.2,1.4,.4,1) forwards}
+.book:nth-child(1){animation-delay:1.7s}.book:nth-child(2){animation-delay:1.85s}.book:nth-child(3){animation-delay:2s}.book:nth-child(4){animation-delay:2.15s}.book:nth-child(5){animation-delay:2.3s}.book:nth-child(6){animation-delay:2.45s}
+.book h4{margin:0;font:800 18px/1.1 "Baloo Da 2"}.book small{font-size:9.5px;opacity:.85}
+.book .big{position:absolute;right:4px;bottom:-16px;font:800 78px/1 "Baloo Da 2";opacity:.28}
+.book .cnt{position:absolute;left:10px;bottom:9px;font-size:9.5px;background:#0004;padding:2px 8px;border-radius:8px}
+.c1{background:linear-gradient(145deg,#6b90ff,#1e60d7)}.c2{background:linear-gradient(145deg,#1d79e1,#0f4e8f)}
+.c3{background:linear-gradient(145deg,#615cff,#2b3ee0)}.c4{background:linear-gradient(145deg,#2a384a,#11181f)}
+.c5{background:linear-gradient(145deg,#3f8bf4,#1267be)}.c6{background:linear-gradient(145deg,#1a447a,#0b233d)}
+.tab{position:absolute;bottom:0;inset-inline:0;height:62px;background:var(--scr-card);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding-top:10px;font-size:9.5px;color:var(--muted);z-index:3}
+.tab div{text-align:center}.tab .on{color:var(--red);font-weight:600}.tab i{display:block;font-style:normal;font-size:16px}
+.hb{position:absolute;bottom:7px;left:50%;width:108px;height:4px;border-radius:3px;background:var(--scr-ink);transform:translateX(-50%);z-index:6;opacity:.8}
+.shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,#ffffff1f 50%,transparent 60%);pointer-events:none;z-index:7;animation:shine 6s 3.5s infinite}
+
+.fc{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 18px 34px -14px #0005;font-size:14px;font-weight:600;opacity:0;animation:icon .8s cubic-bezier(.2,1.5,.4,1) forwards,bob 5s ease-in-out infinite;z-index:3}
+.fc small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.fc i{font-style:normal;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--red2),var(--redd));color:#fff}
+.f1{left:-2%;top:14%;animation-delay:2s,3s}.f2{right:-4%;top:42%;animation-delay:2.3s,3.4s}.f3{left:2%;bottom:10%;animation-delay:2.6s,3.2s}
+
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes pop{0%{opacity:0;transform:translateY(130px) scale(.4) rotate(-8deg)}60%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes morph{50%{border-radius:56% 44% 42% 58%;transform:rotate(12deg) scale(1.05)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes book{from{opacity:0;transform:translateY(24px) scale(.8)}to{opacity:1;transform:none}}
+@keyframes icon{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+@keyframes bob{50%{translate:0 -10px}}
+@keyframes isl{0%,80%,100%{width:94px}88%{width:122px}}
+@keyframes shine{0%{transform:translateX(-120%)}40%,100%{transform:translateX(120%)}}
+@keyframes blink{50%{box-shadow:0 0 0 8px #1d5fe100}}
+@media(max-width:920px){
+  .links{display:none}.wrap{padding:0 20px}
+  main{grid-template-columns:1fr;text-align:center}.sub{margin-inline:auto}.btns,.chips{justify-content:center}
+  .stage{height:620px}.f1{left:0}.f2{right:0}
+}
+/* testimonials */
+.tm{padding:20px 0 90px;text-align:center}
+.tm h2{font:800 clamp(32px,4.5vw,58px)/1.3 'Baloo Da 2';margin:0 0 10px;letter-spacing:-.5px}
+.tm h2 em{font-style:normal;background:linear-gradient(100deg,var(--red),var(--red2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tm .lead{color:var(--muted);font-size:19px;margin:0 0 46px}
+.mq{position:relative;overflow:hidden;margin:0 -36px 20px;padding:14px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.trk{display:flex;gap:20px;width:max-content;animation:mq 70s linear infinite}
+.mq.rev .trk{animation-direction:reverse;animation-duration:80s}
+.mq:hover .trk{animation-play-state:paused}
+.rc{width:380px;flex:none;padding:24px 26px;text-align:left;display:flex;flex-direction:column;gap:14px;cursor:default}
+.rc.big{width:470px}
+.rc .stars{color:#ffc014;letter-spacing:3px;font-size:19px;text-shadow:0 2px 8px #ffc01466}
+.rc p{margin:0;font-size:17px;line-height:1.85;color:var(--ink)}.rc.big p{font-size:19px}
+.who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.who i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:700 17px 'Baloo Da 2';font-style:normal;background:#1d5fe11f;color:var(--red)}
+.who b{display:block;font:700 16px 'Baloo Da 2';line-height:1.2}.who small{font-size:13px;color:var(--muted)}
+.qm{position:absolute;right:22px;top:6px;font:800 80px/1 'Baloo Da 2';color:var(--red);opacity:.1;pointer-events:none}
+.rc{overflow:hidden}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:920px){.mq{margin:0 -20px 16px}.rc{width:300px}.rc.big{width:340px}}
+@media(prefers-reduced-motion:reduce){.trk{animation:none}.mq{overflow-x:auto}}
+/* feature splits */
+.status svg[fill='none']{fill:none}
+.fs{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:30px 0 70px}
+.fs h2{font:800 clamp(30px,4vw,52px)/1.3 'Baloo Da 2';margin:0 0 18px;letter-spacing:-.5px}
+.fs h2 em{font-style:normal;background:linear-gradient(100deg,var(--red),var(--red2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.fs p.d{font-size:18.5px;line-height:1.95;color:var(--muted);max-width:530px;margin:0 0 26px}
+.fl{list-style:none;padding:0;margin:0;display:grid;gap:12px;max-width:540px}
+.fl li{display:flex;gap:14px;align-items:flex-start;padding:15px 18px}
+.fl i{flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-style:normal;font-size:19px;background:linear-gradient(135deg,var(--red2),var(--redd));box-shadow:0 8px 16px -6px #1d5fe188}
+.fl b{display:block;font:700 17px 'Baloo Da 2'}.fl span{font-size:14.5px;color:var(--muted);line-height:1.7}
+.pstage{position:relative;height:660px;display:grid;place-items:center;perspective:1500px}
+.pstage .blob{width:380px;height:380px}.pstage .ring{width:500px;height:500px}
+.pw2{opacity:0;transform-origin:50% 85%}.in .pw2{animation:pop 1.2s .15s cubic-bezier(.2,1.5,.35,1) both}
+.pp{padding:54px 14px 0}.top{display:flex;justify-content:space-between;font-size:17px;color:var(--muted)}
+.av{position:relative;width:78px;height:78px;border-radius:50%;margin:2px auto 8px;background:linear-gradient(135deg,var(--red2),var(--redd));display:grid;place-items:center;color:#fff;font:800 32px 'Baloo Da 2';box-shadow:0 10px 20px #1d5fe155}
+.av::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--red);opacity:.5;animation:ping 2.4s infinite}
+.pn{text-align:center;font:800 18px 'Baloo Da 2'}.ps{text-align:center;font-size:11px;color:var(--muted)}
+.sr{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}
+.sr div{background:var(--scr-card);border:1px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center;font-size:10px;color:var(--muted)}
+.sr b{display:block;font:800 16px 'Baloo Da 2';color:var(--red)}
+.bd{display:flex;gap:6px;justify-content:center;margin:4px 0 12px}
+.bd span{width:38px;height:44px;clip-path:polygon(50% 0,100% 15%,100% 65%,50% 100%,0 65%,0 15%);background:var(--track);display:grid;place-items:center;font-size:16px;opacity:.55;filter:grayscale(1)}
+.bd span.on{background:linear-gradient(145deg,#ffd166,#ff7a1a);opacity:0;filter:none;transform:scale(0)}
+.in .bd span.on{animation:badge .6s cubic-bezier(.2,1.6,.4,1) forwards}.bd span:nth-child(2){animation-delay:1.1s!important}.bd span:nth-child(3){animation-delay:1.3s!important}.bd span:nth-child(1){animation-delay:.9s!important}
+.shd{font:700 13px 'Baloo Da 2';margin:0 2px 6px}
+.sj{background:var(--scr-card);border:1px solid var(--line);border-radius:14px;padding:9px 12px;margin-bottom:8px}
+.sj h5{margin:0 0 6px;font-size:12px;display:flex;justify-content:space-between;font-weight:600}.sj h5 em{font-style:normal;color:var(--muted);font-weight:400}
+.bar{display:flex;gap:2px;height:7px;border-radius:5px;overflow:hidden;background:var(--track)}
+.bar i{display:block;height:100%;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1) 1s}.in .bar i{width:var(--w)}
+.bar i:nth-child(1){background:#1d5fe1}.bar i:nth-child(2){background:#615cff}.bar i:nth-child(3){background:#ffc14d}
+.lh{padding:52px 14px 0}.trs{display:flex;justify-content:space-between;font-size:20px;padding:6px 8px 10px}.trs span{opacity:.3;filter:grayscale(1)}.trs span:first-child{opacity:1;filter:none;animation:bob 3s ease-in-out infinite}
+.lg{display:flex;justify-content:space-between;font-size:11.5px;margin-bottom:5px}.lg b{font-weight:600}.lg em{font-style:normal;color:var(--red);font-weight:600}
+.lgb{height:7px;border-radius:5px;background:var(--track);overflow:hidden;margin-bottom:12px}.lgb i{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,var(--red2),var(--red));transition:width 1.8s cubic-bezier(.2,.8,.2,1) .9s}.in .lgb i{width:95%}
+.lst{display:flex;justify-content:space-between;font:700 13px 'Baloo Da 2';margin-bottom:6px}.lst span{font:400 11px 'Hind Siliguri';color:var(--muted)}
+.lr{display:flex;align-items:center;gap:9px;padding:7px 9px;margin-bottom:6px;border-radius:13px;background:var(--scr-card);border:1px solid var(--line);font-size:12px;opacity:0}
+.in .lr{animation:slidein .6s calc(var(--k)*.13s + .9s) cubic-bezier(.2,.9,.3,1.2) forwards}
+.lr .n{width:16px;font-weight:700;color:var(--muted);font-size:11px}.lr .a{width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font:700 13px 'Baloo Da 2'}
+.lr div{flex:1;line-height:1.25}.lr small{display:block;color:var(--muted);font-size:9.5px}.lr .x{flex:none;font-weight:700;color:var(--red);font-size:11px}
+.lr.g{background:linear-gradient(90deg,#ffc14d33,var(--scr-card))}.lr.me{border-color:var(--red);animation-name:slidein,glowme;animation-duration:.6s,2s;animation-delay:calc(var(--k)*.13s + .9s),2.5s;animation-iteration-count:1,infinite;animation-fill-mode:forwards,none}
+.tut{position:relative;height:600px;display:grid;place-items:center}
+.halo{position:absolute;width:460px;height:460px;border-radius:50%;background:radial-gradient(closest-side,#3d7dff55,#3d7dff11 70%,transparent);animation:pulse 5s ease-in-out infinite}
+.bot{position:relative;width:340px;z-index:2;opacity:0;transform:scale(.5) translateY(60px)}.in .bot{animation:botin 1s .2s cubic-bezier(.2,1.5,.35,1) forwards}
+.rb{animation:float 5s 1.2s ease-in-out infinite}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+.wave{transform-box:fill-box;transform-origin:15% 10%;animation:wave 2.2s ease-in-out infinite}
+.ant{animation:pulse2b 1.6s infinite;transform-box:fill-box;transform-origin:center}
+.shad{transform-box:fill-box;transform-origin:center;animation:shad 5s 1.2s ease-in-out infinite}
+.tb{position:absolute;z-index:3;padding:11px 16px;border-radius:18px 18px 18px 4px;font-size:14px;font-weight:600;opacity:0}
+.t1{left:2%;top:12%;animation:tcy 8s 1.5s infinite}.t2{right:0;top:26%;border-radius:18px 18px 4px 18px;animation:tcy 8s 5.5s infinite}
+.tc{position:absolute;z-index:3;padding:9px 14px;border-radius:14px;font-size:13.5px;font-weight:600;animation:bob 5s ease-in-out infinite}
+.c1b{left:4%;bottom:18%;animation-delay:.5s}.c2b{right:2%;bottom:12%;animation-delay:1.4s}.c3b{right:12%;top:6%;animation-delay:2.2s}
+@keyframes ping{0%{transform:scale(.9);opacity:.6}100%{transform:scale(1.35);opacity:0}}
+@keyframes badge{to{opacity:1;transform:none}}
+@keyframes slidein{from{opacity:0;transform:translateX(46px)}to{opacity:1;transform:none}}
+@keyframes glowme{50%{box-shadow:0 0 0 4px #1d5fe130}}
+@keyframes botin{to{opacity:1;transform:none}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-22deg)}}
+@keyframes pulse2b{50%{transform:scale(1.5);opacity:.6}}
+@keyframes shad{50%{transform:scale(.82);opacity:.5}}
+@keyframes tcy{0%{opacity:0;transform:translateY(14px) scale(.9)}6%,42%{opacity:1;transform:none}50%,100%{opacity:0;transform:translateY(-10px)}}
+@media(max-width:920px){.fs{grid-template-columns:1fr;text-align:center}.fs p.d,.fl{margin-inline:auto}.fl{text-align:left}.tut{height:520px}.bot{width:290px}}
+/* online section */
+:root{--o-bg:linear-gradient(180deg,#d3e3ff 0%,#f3f7ff 55%,#fff 100%);--o-h1:#0f48b0;--o-h2:#4785ff;--v1:#e3edff;--v2:#b0ccff;--track:#d3def3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--o-bg:linear-gradient(180deg,#0b2e5e 0%,#07101c 50%,#050304 100%);--o-h1:#ffffff;--o-h2:#b3cdff;--v1:#0a1e3a;--v2:#060d12;--track:#2a313a}}
+:root[data-theme="dark"]{--o-bg:linear-gradient(180deg,#0b2e5e 0%,#07101c 50%,#050304 100%);--o-h1:#ffffff;--o-h2:#b3cdff;--v1:#0a1e3a;--v2:#060d12;--track:#2a313a}
+@property --p{syntax:"<number>";inherits:true;initial-value:0}
+.online{position:relative;margin:0 0 90px;padding:76px 44px 60px;border-radius:64px 64px 40px 40px;background:var(--o-bg);border:1px solid var(--gl-line);box-shadow:0 40px 90px -40px #1d5fe166;overflow:hidden;isolation:isolate;text-align:center}
+.online::before{content:"";position:absolute;left:50%;top:-180px;width:720px;height:360px;transform:translateX(-50%);background:radial-gradient(closest-side,#3d7dff66,transparent);filter:blur(30px);z-index:-1;animation:pulse2 6s ease-in-out infinite}
+.online h2{font:800 clamp(30px,4.2vw,54px)/1.3 "Baloo Da 2";margin:0 0 12px;background:linear-gradient(90deg,var(--o-h1),var(--o-h2),var(--o-h1));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite}
+.online .lead{font-size:19px;color:var(--ink);opacity:.85;max-width:640px;margin:0 auto 50px;line-height:1.8}
+.ofeat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;text-align:left}
+.of .vis{position:relative;height:340px;border-radius:34px;overflow:hidden;background:linear-gradient(150deg,var(--v1),var(--v2));border:1px solid var(--gl-line);box-shadow:0 30px 50px -30px #1d5fe188;transition:transform .5s cubic-bezier(.2,.9,.3,1.2),box-shadow .4s}
+.of:hover .vis{transform:translateY(-8px) scale(1.01);box-shadow:0 40px 60px -28px #1d5fe1aa}
+.of h3{font:800 34px/1.2 "Baloo Da 2";margin:26px 0 8px;background:linear-gradient(90deg,var(--red),var(--red2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.of p{margin:0;font-size:17px;line-height:1.85;color:var(--muted)}
+.bdg{position:absolute;z-index:3;left:18px;top:18px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:linear-gradient(135deg,#ffe08a,#ff9f43);box-shadow:0 10px 20px #0004;animation:bob 4.5s ease-in-out infinite}
+.card{position:absolute;left:12%;right:12%;top:62px;bottom:-30px;border-radius:26px 26px 0 0;background:var(--scr-card);color:var(--scr-ink);padding:22px 22px 0;box-shadow:0 -10px 40px #0003;font-size:13px;transition:background .4s,color .4s}
+.card .tt{text-align:center;font:700 15px "Baloo Da 2";margin-bottom:10px}
+.card .br{font:800 17px "Baloo Da 2";color:var(--red)}.card .br span{color:var(--scr-ink);font-weight:600;font-size:14px}
+.tip{margin:10px 0;padding:9px 12px;border-radius:12px;background:#1d5fe114;border:1px solid #1d5fe133;font-size:12px;color:var(--muted)}
+.row{display:flex;gap:16px;align-items:center}.st{flex:1;display:grid;gap:9px;font-size:12.5px}
+.st div{display:flex;justify-content:space-between;opacity:0;transform:translateX(-14px);transition:.6s}
+.in .st div{opacity:1;transform:none}.in .st div:nth-child(2){transition-delay:.15s}.in .st div:nth-child(3){transition-delay:.3s}.in .st div:nth-child(4){transition-delay:.45s}
+.st b{font-weight:600}
+.rg{position:relative;width:104px;height:104px;border-radius:50%;background:conic-gradient(var(--red) calc(var(--p)*1%),var(--track) 0);display:grid;place-items:center;transition:--p 2s cubic-bezier(.2,.8,.2,1)}
+.in .rg{--p:43}
+.rg::before{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--scr-card)}
+.rg b{position:relative;font:800 22px "Baloo Da 2";line-height:1}.rg small{display:block;font:400 9px "Hind Siliguri";color:var(--muted)}
+.chat{position:absolute;inset:0;padding:20px 20px 0;display:flex;flex-direction:column;gap:12px;color:var(--scr-ink)}
+.chead{display:flex;align-items:center;justify-content:space-between;margin-left:46px}
+.logo2{position:absolute;left:14px;top:12px;width:54px;height:54px;border-radius:18px;background:linear-gradient(135deg,var(--red2),var(--redd));display:grid;place-items:center;color:#fff;font:800 22px "Baloo Da 2";box-shadow:0 12px 24px -6px #1d5fe199;animation:bob 4.5s ease-in-out infinite;z-index:3}
+.chead b{font:700 17px "Baloo Da 2"}.chip2{font-size:12px;padding:6px 12px;border-radius:99px;background:var(--gl);border:1px solid var(--gl-line)}
+.msg{max-width:84%;padding:12px 15px;border-radius:18px;font-size:13px;line-height:1.7;background:var(--gl);border:1px solid var(--gl-line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;transform:translateY(20px) scale(.95)}
+.m1{align-self:flex-end;margin-top:34px;border-radius:18px 18px 4px 18px}.m2{border-radius:18px 18px 18px 4px;background:linear-gradient(135deg,#1d5fe130,var(--gl))}
+.in .m1{animation:msg .6s .3s forwards}.in .m2{animation:msg .6s 1.9s forwards}
+.dots{display:flex;gap:5px;align-self:flex-start;padding:12px 16px;border-radius:18px;background:var(--gl);border:1px solid var(--gl-line);opacity:0}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--red);animation:dot 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+.in .dots{animation:dots 1.2s .9s forwards;position:absolute;left:20px;top:150px}
+@keyframes msg{to{opacity:1;transform:none}}
+@keyframes dots{0%{opacity:0}15%,85%{opacity:1}100%{opacity:0}}
+@keyframes dot{50%{transform:translateY(-6px);opacity:.4}}
+@keyframes pulse2{50%{opacity:.6;transform:translateX(-50%) scale(1.15)}}
+@media(max-width:920px){.online{padding:56px 20px 40px;border-radius:40px}.ofeat{grid-template-columns:1fr}}
+/* course section */
+:root{--gl:#ffffffb8;--gl2:#ffffff70;--gl-line:#ffffffd0;--sec-bg:linear-gradient(160deg,#fff,#e3edff);--hd1:#1d5fe1;--hd2:#6b90ff;--card-ink:#12181d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--gl:#ffffff0f;--gl2:#ffffff08;--gl-line:#ffffff1f;--sec-bg:linear-gradient(160deg,#000,#050d1a);--hd1:#b3cbff;--hd2:#6b9dff}}
+:root[data-theme="dark"]{--gl:#ffffff0f;--gl2:#ffffff08;--gl-line:#ffffff1f;--sec-bg:linear-gradient(160deg,#000,#050d1a);--hd1:#b3cbff;--hd2:#6b9dff}
+.courses{position:relative;margin:10px 0 90px;padding:80px 44px 56px;border-radius:56px;background:var(--sec-bg);border:1px solid var(--gl-line);box-shadow:0 40px 90px -40px #1d5fe166,inset 0 1px 0 #ffffff55;overflow:hidden;isolation:isolate}
+.courses::before,.courses::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(90px);z-index:-1;animation:drift 14s ease-in-out infinite}
+.courses::before{background:#3d7dff55;left:-120px;top:-100px}.courses::after{background:#1856c455;right:-100px;bottom:-120px;animation-delay:-7s}
+.courses h2{font:800 clamp(30px,4.2vw,54px)/1.3 "Baloo Da 2";text-align:center;margin:0 0 10px;background:linear-gradient(90deg,var(--hd1),var(--hd2),var(--hd1));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.courses .lead{text-align:center;color:var(--muted);font-size:18px;max-width:620px;margin:0 auto 46px;line-height:1.8}
+.centers{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:40px}
+.gl{position:relative;border-radius:24px;background:var(--gl);border:1px solid var(--gl-line);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);transition:transform .35s cubic-bezier(.2,.9,.3,1.2),border-color .3s,box-shadow .3s}
+.gl::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),#3d7dff33,transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.gl:hover{transform:translateY(-8px);border-color:var(--red);box-shadow:0 24px 40px -20px #1d5fe177}.gl:hover::before{opacity:1}
+.ct{padding:20px 22px}.ct h3{margin:0 0 8px;font:800 20px "Baloo Da 2";color:var(--ink)}.ct p{margin:0;font-size:14.5px;line-height:1.7;color:var(--muted)}
+.ct em{display:inline-block;margin-top:10px;font-style:normal;font-size:12.5px;padding:3px 10px;border-radius:99px;background:#1d5fe11f;color:var(--red);font-weight:600}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.cc{padding:14px 14px 20px;text-align:center;cursor:pointer}
+.cc.hot{border-color:transparent;background:linear-gradient(var(--gl),var(--gl)) padding-box,conic-gradient(from var(--ang,0deg),#ffb020,#3d7dff,#ff7a1a,#ffb020) border-box;border:2.5px solid transparent;animation:ang 5s linear infinite}
+.cv{position:relative;height:170px;border-radius:20px;overflow:hidden;display:grid;place-items:center;color:#fff;margin-bottom:16px;background:var(--bgc)}
+.cv::before,.cv::after{content:"";position:absolute;border-radius:50%;background:#ffffff26}
+.cv::before{width:130px;height:130px;right:-34px;top:-40px}.cv::after{width:80px;height:80px;left:-20px;bottom:-26px;background:#00000026}
+.cv b{position:relative;z-index:1;font:800 30px/1.15 "Baloo Da 2";text-shadow:0 4px 14px #0005;transition:transform .4s}
+.cc:hover .cv b{transform:scale(1.1) rotate(-2deg)}
+.cc h4{margin:0 0 4px;font:700 19px "Baloo Da 2";color:var(--ink)}.cc span{font-size:14px;color:var(--muted)}
+.tagh{position:absolute;top:10px;left:10px;z-index:2;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#000a;color:#ffd166}
+.rv{opacity:0;transform:translateY(40px) scale(.96);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+.rv.in{opacity:1;transform:none}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes ang{to{--ang:360deg}}
+@keyframes flow{to{background-position:200% center}}
+@keyframes drift{50%{transform:translate(60px,40px) scale(1.15)}}
+@media(max-width:920px){.courses{padding:56px 20px 36px;border-radius:36px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo"><i>প্র</i>প্রস্তুতি</div>
+  <div class="links"><a href="#">বৈশিষ্ট্য</a><a href="#">পরীক্ষা</a><a href="#">যোগাযোগ</a></div>
+  <div class="right">
+    <button class="tg" id="tg" aria-label="থিম বদলাও">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="login">লগ ইন</button>
+  </div>
+</nav>
+
+<main>
+  <section>
+    <span class="tag"><b></b>নতুন ধরনের পড়ার অভিজ্ঞতা</span>
+    <h1>পড়াশোনা হোক খেলার মতো, <em>প্রস্তুতি</em> হোক নিজের মতো</h1>
+    <p class="sub">ষষ্ঠ থেকে অষ্টম শ্রেণি, SSC, HSC, ভর্তি পরীক্ষা, BCS কিংবা চাকরির পরীক্ষা — সবকিছুর প্রস্তুতি এখন এক জায়গায়। নিজের সময়ে অনুশীলন করো, পয়েন্ট জেতো, আর রোজ একটু একটু করে লক্ষ্যের দিকে এগোও।</p>
+    <div class="btns">
+      <button class="btn p">আজই শুরু করো</button>
+      <button class="btn s">অ্যাপ নামাও</button>
+    </div>
+    <div class="chips"><span>মডেল টেস্ট</span><span>স্মার্ট স্টাডি প্ল্যান</span><span>স্ট্রিক ও র‍্যাংক</span></div>
+  </section>
+
+  <section class="stage" aria-label="অ্যাপের প্রিভিউ">
+    <div class="ring"></div><div class="blob"></div>
+    <div class="fc f1"><i>🔥</i><div>১২ দিনের স্ট্রিক<small>চালিয়ে যাও!</small></div></div>
+    <div class="fc f2"><i>🏆</i><div>র‍্যাংক #৩<small>এই সপ্তাহে</small></div></div>
+    <div class="fc f3"><i>✓</i><div>কুইজ সম্পন্ন<small>স্কোর ৯২%</small></div></div>
+    <div class="pw"><div class="pf">
+      <div class="phone"><div class="screen">
+        <div class="island"></div>
+        <div class="status"><span id="clock">৯:৪১</span>
+          <span class="r">
+            <svg width="18" height="12" viewBox="0 0 18 12"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg>
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.3 6.3 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1" fill="currentColor" stroke="none"/></svg>
+            <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="22" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="16" height="9" rx="2"/><path d="M24 4.5v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" opacity=".5"/></svg>
+          </span></div>
+        <div class="content">
+          <p class="hi">শুভ সকাল 👋</p>
+          <div class="sec">বিষয় ভিত্তিক</div>
+          <div class="search">🔍 বই বা অধ্যায় খুঁজো</div>
+          <div class="grid">
+            <div class="book c1"><h4>বাংলা</h4><small>১ম পত্র</small><span class="big">অ</span><span class="cnt">৪ অধ্যায়</span></div>
+            <div class="book c2"><h4>বাংলা</h4><small>২য় পত্র</small><span class="big">আ</span><span class="cnt">১০৪ প্রশ্ন</span></div>
+            <div class="book c3"><h4>ইংরেজি</h4><small>১ম পত্র</small><span class="big">A</span><span class="cnt">৩ অধ্যায়</span></div>
+            <div class="book c4"><h4>ইংরেজি</h4><small>২য় পত্র</small><span class="big">a</span><span class="cnt">১৫০ প্রশ্ন</span></div>
+            <div class="book c5"><h4>তথ্য ও যোগাযোগ প্রযুক্তি</h4><span class="big" style="font-size:52px">&lt;/&gt;</span></div>
+            <div class="book c6"><h4>পদার্থবিজ্ঞান</h4><small>১ম পত্র</small><span class="big" style="font-size:60px">⚛</span></div>
+          </div>
+        </div>
+        <div class="tab"><div><i>⌂</i>হোম</div><div class="on"><i>▤</i>বিষয়</div><div><i>★</i>চ্যালেঞ্জ</div><div><i>◉</i>প্রোফাইল</div></div>
+        <div class="hb"></div><div class="shine"></div>
+      </div></div>
+    </div></div>
+  </section>
+</main>
+
+<section class="courses" id="courses">
+  <h2 class="rv">তোমার লক্ষ্য অনুযায়ী কোর্স বেছে নাও</h2>
+  <p class="lead rv" style="--i:1">স্কুলের পরীক্ষা থেকে সরকারি চাকরি পর্যন্ত — প্রতিটি ধাপের জন্য আলাদা পরিকল্পনা, অনুশীলন আর মেন্টরিং।</p>
+  <div class="centers" id="centers"></div>
+  <div class="cgrid" id="cgrid"></div>
+</section>
+
+<section class="online" id="online">
+  <h2 class="rv">যখন খুশি, যেভাবে খুশি — শেখা হোক অনলাইনেই</h2>
+  <p class="lead rv" style="--i:1">কুইজ, মডেল টেস্ট আর এআই সহায়কের সাথে নিজের গতিতে এগিয়ে চলো। দুর্বল জায়গা চিনে নাও, তারপর সেখানেই জোর দাও।</p>
+  <div class="ofeat">
+    <article class="of rv" style="--i:2">
+      <div class="vis"><div class="bdg">📝</div>
+        <div class="card">
+          <div class="tt">পদার্থবিজ্ঞান ১ম পত্র</div>
+          <div class="br">প্র্যাকটিস জোন <span>বিষয়ভিত্তিক অনুশীলন</span></div>
+          <div class="tip">সুন্দর এগোচ্ছো! আরও কয়েকটি অধ্যায় ঘষেমেজে নিলেই স্কোর বাড়বে।</div>
+          <div class="row">
+            <div class="st"><div><span>অধ্যায়</span><b>৫/৮</b></div><div><span>অনুশীলিত প্রশ্ন</span><b>২৫৬/৪৬০০</b></div><div><span>বাকি আছে</span><b>৪০০</b></div><div><span>সঠিক উত্তর</span><b>৬০%</b></div></div>
+            <div class="rg"><div style="position:relative;text-align:center"><b data-count="43">০%</b><small>প্রস্তুতি</small></div></div>
+          </div>
+        </div>
+      </div>
+      <h3>প্র্যাকটিস জোন</h3>
+      <p>প্রতিদিনের কুইজ, প্রশ্নব্যাংক আর পূর্ণাঙ্গ মডেল টেস্টের মাধ্যমে নিজের অগ্রগতি মাপো। কোথায় পিছিয়ে আছো, সেটা স্পষ্ট দেখা যাবে।</p>
+    </article>
+    <article class="of rv" style="--i:3">
+      <div class="vis"><div class="logo2">জি</div>
+        <div class="chat">
+          <div class="chead"><b>জিজ্ঞাসা</b><span class="chip2">পদার্থবিজ্ঞান ▾</span></div>
+          <div class="msg m1">নিউটনের তিনটি গতিসূত্র সহজ উদাহরণ দিয়ে বুঝিয়ে দাও</div>
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="msg m2">প্রথম সূত্র: বাইরের বল না পড়লে স্থির বসে থাকা বল স্থিরই থাকে। দ্বিতীয়: বল বাড়লে ত্বরণও বাড়ে। তৃতীয়: প্রতিটি ক্রিয়ার একটি সমান ও বিপরীত প্রতিক্রিয়া আছে। চাইলে প্রতিটার ছবিও বুঝিয়ে দেই!</div>
+        </div>
+      </div>
+      <h3>জিজ্ঞাসা এআই</h3>
+      <p>রাত দুটোয়ও পাশে থাকা পড়ার সাথি। কঠিন প্রশ্নের সমাধান, সহজ উদাহরণ আর পরীক্ষার গুছিয়ে নেওয়া পরিকল্পনা — সব কিছু মুহূর্তেই পাও।</p>
+    </article>
+  </div>
+</section>
+
+<section class='fs' id='profile'>
+  <div class='rv'>
+    <h2>তোমার <em>প্রোফাইলেই</em> ফুটে ওঠে প্রতিদিনের উন্নতি</h2>
+    <p class='d'>কতদূর এগোলে, কোন বিষয়ে এগিয়ে আছো আর কোথায় আরেকটু সময় দরকার — সবই এক পাতায় সাজানো। অর্জন করা ব্যাজ, স্ট্রিক আর বিষয়ভিত্তিক রিপোর্ট দেখে নিজেই বুঝে নাও পরের পদক্ষেপ।</p>
+    <ul class='fl'>
+      <li class='gl'><i>📊</i><div><b>প্রগ্রেস রিপোর্ট</b><span>প্রতিটি বিষয়ের শক্তি ও দুর্বলতা রঙিন বারে এক নজরে দেখো।</span></div></li>
+      <li class='gl'><i>🏅</i><div><b>ব্যাজ ও লেভেল</b><span>লক্ষ্য ছুঁলেই নতুন ব্যাজ, আর পরের লেভেলে ওঠার উৎসাহ।</span></div></li>
+      <li class='gl'><i>🔥</i><div><b>স্ট্রিক ট্র্যাকার</b><span>রোজ পড়লে স্ট্রিক বাড়ে, আর অভ্যাস গড়ে ওঠে নিজে থেকেই।</span></div></li>
+    </ul>
+  </div>
+  <div class='pstage rv' style='--i:2'>
+    <div class='ring'></div><div class='blob'></div>
+    <div class='pw2'><div class='pf'><div class='phone'><div class='screen' data-sb>
+      <div class='pp'>
+        <div class='top'><span>←</span><span>⚙</span></div>
+        <div class='av'>র</div><div class='pn'>রাফিয়া ইসলাম</div><div class='ps'>একাদশ শ্রেণি • ঢাকা</div>
+        <div class='sr'><div><b>৪৮৫০</b>মোট XP</div><div><b>১২ দিন</b>স্ট্রিক</div><div><b>#৩</b>র‍্যাংক</div></div>
+        <div class='bd'><span class='on'>🥇</span><span class='on'>⚡</span><span class='on'>📚</span><span>🔒</span><span>🔒</span></div>
+        <div class='shd'>বিষয়ভিত্তিক অগ্রগতি</div>
+        <div class='sj'><h5>পদার্থবিজ্ঞান <em>৬৮%</em></h5><div class='bar'><i style='--w:42%'></i><i style='--w:16%'></i><i style='--w:10%'></i></div></div>
+        <div class='sj'><h5>রসায়ন <em>৫৫%</em></h5><div class='bar'><i style='--w:30%'></i><i style='--w:15%'></i><i style='--w:10%'></i></div></div>
+        <div class='sj'><h5>গণিত <em>৭৭%</em></h5><div class='bar'><i style='--w:52%'></i><i style='--w:15%'></i><i style='--w:10%'></i></div></div>
+      </div>
+    </div></div></div></div>
+  </div>
+</section>
+
+<section class='fs' id='leaderboard'>
+  <div class='rv'>
+    <h2>প্রতি সপ্তাহের <em>লিডারবোর্ডে</em> নিজের জায়গা পাকা করো</h2>
+    <p class='d'>সারা সপ্তাহের অনুশীলনে যত XP জিতবে, তালিকায় তত ওপরে উঠবে। বন্ধু আর সমবয়সীদের সাথে সুস্থ প্রতিযোগিতায় পড়ার ইচ্ছা আপনাআপনি বেড়ে যায়।</p>
+    <ul class='fl'>
+      <li class='gl'><i>🗓</i><div><b>সাপ্তাহিক লিগ</b><span>প্রতি সপ্তাহে নতুন করে শুরু, তাই সবার সামনে সমান সুযোগ।</span></div></li>
+      <li class='gl'><i>🚀</i><div><b>লিগ প্রমোশন</b><span>পর্যাপ্ত XP জমালেই উঠে যাও পরের লিগে।</span></div></li>
+      <li class='gl'><i>⚡</i><div><b>তাৎক্ষণিক র‍্যাংক</b><span>প্রতিটি কুইজের পরেই তালিকায় তোমার অবস্থান বদলে যায়।</span></div></li>
+    </ul>
+  </div>
+  <div class='pstage rv' style='--i:2'>
+    <div class='ring'></div><div class='blob'></div>
+    <div class='pw2'><div class='pf'><div class='phone'><div class='screen' data-sb>
+      <div class='lh'>
+        <div class='trs'><span>🏆</span><span>🏆</span><span>🏆</span><span>🏆</span><span>🏆</span></div>
+        <div class='lg'><b>ব্রোঞ্জ লিগ</b><em>৯৫০/১০০০ XP</em></div><div class='lgb'><i></i></div>
+        <div class='lst'>নিরাপদ অবস্থান <span>বাকি ২ দিন</span></div>
+        <div class='lr g' style='--k:0'><span class='n'>১</span><span class='a' style='background:linear-gradient(135deg,#ff7a1a,#1856c4)'>আ</span><div>আরিফ হাসান<small>একাদশ শ্রেণি</small></div><span class='x'>৩২৮০ XP</span></div>
+        <div class='lr' style='--k:1'><span class='n'>২</span><span class='a' style='background:linear-gradient(135deg,#1d79e1,#1a447a)'>নু</span><div>নুসরাত জাহান<small>দ্বাদশ শ্রেণি</small></div><span class='x'>৩১৪০ XP</span></div>
+        <div class='lr' style='--k:2'><span class='n'>৩</span><span class='a' style='background:linear-gradient(135deg,#5a88ff,#0f48b0)'>তা</span><div>তানভীর আহমেদ<small>দ্বাদশ শ্রেণি</small></div><span class='x'>২৯৬০ XP</span></div>
+        <div class='lr' style='--k:3'><span class='n'>৪</span><span class='a' style='background:linear-gradient(135deg,#3f8bf4,#135488)'>সা</span><div>সাদিয়া রহমান<small>একাদশ শ্রেণি</small></div><span class='x'>২৭৫০ XP</span></div>
+        <div class='lr me' style='--k:4'><span class='n'>৫</span><span class='a' style='background:linear-gradient(135deg,var(--red2),var(--redd))'>তু</span><div>তুমি<small>একাদশ শ্রেণি</small></div><span class='x'>২৫১০ XP</span></div>
+        <div class='lr' style='--k:5'><span class='n'>৬</span><span class='a' style='background:linear-gradient(135deg,#2a384a,#1856c4)'>মে</span><div>মেহেদী হাসান<small>দশম শ্রেণি</small></div><span class='x'>২৩০০ XP</span></div>
+      </div>
+    </div></div></div></div>
+  </div>
+</section>
+
+<section class='fs' id='tutor'>
+  <div class='rv'>
+    <h2>কোনো <em>ডাউট</em> আর আটকে রাখবে না</h2>
+    <p class='d'>কোনো টপিক না বুঝলে বা মনে খটকা লাগলে সরাসরি এআই টিউটরকে জিজ্ঞেস করো। জটিল বিষয় সহজ ভাষায়, উদাহরণ আর ধাপে ধাপে ব্যাখ্যা সহ বুঝিয়ে দেবে — দিন হোক বা মাঝরাত।</p>
+    <ul class='fl'>
+      <li class='gl'><i>💡</i><div><b>সহজ ব্যাখ্যা</b><span>কঠিন ধারণা ছোট ছোট ধাপে ভেঙে বুঝিয়ে দেয়।</span></div></li>
+      <li class='gl'><i>⏰</i><div><b>২৪ ঘণ্টাই পাশে</b><span>পরীক্ষার আগের রাতেও উত্তর পাবে সঙ্গে সঙ্গে।</span></div></li>
+    </ul>
+  </div>
+  <div class='tut rv' style='--i:2'>
+    <div class='halo'></div>
+    <div class='tb gl t1'>কোথায় আটকে গেছ? 🤔</div>
+    <div class='tb gl t2'>চলো ধাপে ধাপে বুঝি ✨</div>
+    <div class='tc gl c1b'>⚛️ পদার্থবিজ্ঞান</div><div class='tc gl c2b'>🧬 জীববিজ্ঞান</div><div class='tc gl c3b'>∑ গণিত</div>
+    <svg class='bot' viewBox='0 0 320 380' aria-label='এআই টিউটর'>
+      <defs><linearGradient id='hg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#fff'/><stop offset='1' stop-color='#c9ddff'/></linearGradient>
+      <radialGradient id='eg'><stop offset='0' stop-color='#fff'/><stop offset='1' stop-color='#5a88ff'/></radialGradient></defs>
+      <ellipse class='shad' cx='160' cy='360' rx='78' ry='11' fill='#000' opacity='.28'/>
+      <g class='rb'>
+        <line x1='160' y1='40' x2='160' y2='74' stroke='#0f48b0' stroke-width='5' stroke-linecap='round'/>
+        <circle class='ant' cx='160' cy='32' r='10' fill='#3d7dff'/>
+        <circle cx='62' cy='136' r='15' fill='#1d5fe1'/><circle cx='258' cy='136' r='15' fill='#1d5fe1'/>
+        <rect x='70' y='70' width='180' height='134' rx='62' fill='url(#hg)' stroke='#b3cdff' stroke-width='2'/>
+        <rect x='92' y='100' width='136' height='74' rx='36' fill='#0b1a2a'/>
+        <ellipse class='eye' cx='130' cy='134' rx='12' ry='15' fill='url(#eg)'/><ellipse class='eye' cx='190' cy='134' rx='12' ry='15' fill='url(#eg)'/>
+        <path d='M146 158q14 11 28 0' stroke='#7aa0ff' stroke-width='4' fill='none' stroke-linecap='round'/>
+        <rect x='100' y='210' width='120' height='112' rx='50' fill='url(#hg)' stroke='#b3cdff' stroke-width='2'/>
+        <circle cx='160' cy='264' r='22' fill='#1d5fe1'/><text x='160' y='272' text-anchor='middle' font-size='20' font-weight='800' fill='#fff' font-family='Baloo Da 2,sans-serif'>প্র</text>
+        <ellipse cx='92' cy='262' rx='15' ry='34' fill='url(#hg)' stroke='#b3cdff' stroke-width='2' transform='rotate(14 92 262)'/>
+        <g class='wave'><ellipse cx='240' cy='246' rx='15' ry='36' fill='url(#hg)' stroke='#b3cdff' stroke-width='2' transform='rotate(-30 240 246)'/><circle cx='258' cy='214' r='13' fill='#1d5fe1'/></g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class='tm' id='feedback'>
+  <h2 class='rv'>শিক্ষার্থীদের মুখে <em>সাফল্যের গল্প</em></h2>
+  <p class='lead rv' style='--i:1'>যারা প্রস্তুতির সাথে পথ চলছে, তাদের অভিজ্ঞতার কিছু কথা।</p>
+  <div class='mq rv' style='--i:2'><div class='trk' id='r1'></div></div>
+  <div class='mq rev rv' style='--i:3'><div class='trk' id='r2'></div></div>
+</section>
+</div>
+<script>
+(function(){
+  var root=document.documentElement,key='prostuti-theme';
+  try{var s=localStorage.getItem(key);if(s)root.setAttribute('data-theme',s)}catch(e){}
+  document.getElementById('tg').onclick=function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);
+    var n=dark?'light':'dark';root.setAttribute('data-theme',n);
+    try{localStorage.setItem(key,n)}catch(e){}
+  };
+  var el=document.getElementById('clock'),bn='০১২৩৪৫৬৭৮৯';
+  function tick(){var d=new Date(),h=d.getHours()%12||12,m=d.getMinutes();
+    el.textContent=(h+':'+(m<10?'0':'')+m).replace(/\d/g,function(c){return bn[c]})}
+  tick();setInterval(tick,1000);
+  var C=[['ধানমন্ডি','মেন্টরদের সঙ্গে সরাসরি ক্লাস ও সাপ্তাহিক মডেল টেস্ট।','অফলাইন ব্যাচ'],['মিরপুর','ছোট ব্যাচে মনোযোগ দিয়ে পড়ার শান্ত পরিবেশ।','সকাল ও বিকাল'],['উত্তরা','প্রশ্ন সমাধান ও দুর্বল বিষয় ঝালাই করার সুযোগ।','নিয়মিত ক্লাস'],['মতিঝিল','চাকরি ও ভর্তি প্রস্তুতির জন্য বিশেষ সেশন।','ছুটির দিনেও চালু'],['ফার্মগেট','অনলাইন আর অফলাইনের মিশেলে সাজানো পড়ার রুটিন।','হাইব্রিড ক্লাস']];
+  var K=[['এসএসসি','এসএসসি সম্পূর্ণ প্রস্তুতি','নবম–দশম শ্রেণি','linear-gradient(145deg,#5a88ff,#0f48b0)',1,'জনপ্রিয়'],['এইচএসসি','এইচএসসি অ্যাকাডেমিক','একাদশ–দ্বাদশ শ্রেণি','linear-gradient(145deg,#1a447a,#1d79e1)',1,'নতুন'],['ভর্তি','ভর্তি পরীক্ষা প্রস্তুতি','মেডিকেল ও বিশ্ববিদ্যালয়','linear-gradient(145deg,#615cff,#2864d6)'],['বিসিএস','বিসিএস প্রিলি ও রিটেন','স্নাতক ও তদূর্ধ্ব','linear-gradient(145deg,#0b233d,#1856c4)'],['English','ইংরেজি দক্ষতা','ষষ্ঠ–অষ্টম শ্রেণি','linear-gradient(145deg,#3f8bf4,#135488)'],['চাকরি','ব্যাংক ও সরকারি চাকরি','সবার জন্য উন্মুক্ত','linear-gradient(145deg,#2a384a,#1d5fe1)']];
+  var ce=document.getElementById('centers'),cg=document.getElementById('cgrid');
+  ce.innerHTML=C.map(function(c,i){return '<div class="gl ct rv" style="--i:'+i+'"><h3>'+c[0]+'</h3><p>'+c[1]+'</p><em>'+c[2]+'</em></div>'}).join('');
+  cg.innerHTML=K.map(function(k,i){return '<div class="gl cc rv'+(k[4]?' hot':'')+'" style="--i:'+i+'"><div class="cv" style="--bgc:'+k[3]+'">'+(k[5]?'<span class="tagh">'+k[5]+'</span>':'')+'<b>'+k[0]+'</b></div><h4>'+k[1]+'</h4><span>'+k[2]+'</span></div>'}).join('');
+  var bnd='০১২৩৪৫৬৭৮৯';
+  var sv='<svg width="18" height="12" viewBox="0 0 18 12"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg><svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.3 6.3 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1" fill="currentColor" stroke="none"/></svg><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="22" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="16" height="9" rx="2"/><path d="M24 4.5v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" opacity=".5"/></svg>';
+  document.querySelectorAll('.screen[data-sb]').forEach(function(s){s.insertAdjacentHTML('afterbegin','<div class="island"></div><div class="status"><span class="clk"></span><span class="r">'+sv+'</span></div>');s.insertAdjacentHTML('beforeend','<div class="hb"></div><div class="shine"></div>')});
+  function clk(){var d=new Date(),h=d.getHours()%12||12,m=d.getMinutes(),t=(h+':'+(m<10?'0':'')+m).replace(/\d/g,function(c){return bn[c]});document.querySelectorAll('.clk').forEach(function(n){n.textContent=t})}
+  clk();setInterval(clk,1000);
+  var R=[['ভর্তি প্রস্তুতির পুরো সময়টা প্রস্তুতি ছিল আমার সাথী। প্রতিদিন একটা মডেল টেস্ট দিতে দিতে পরীক্ষার ভয়টাই কেটে গেছে।','তাহমিদ রহমান','ভর্তি পরীক্ষার্থী',1],['লিডারবোর্ড দেখে পড়ার জেদ চেপে যায়। বন্ধুদের সাথে পাল্লা দিতে গিয়ে রোজ পড়ার অভ্যাস হয়ে গেছে।','নুসরাত জাহান','এইচএসসি পরীক্ষার্থী'],['এআই টিউটর রাত ২টায়ও আমার পদার্থবিজ্ঞানের প্রশ্নের উত্তর দিয়েছে। সকাল পর্যন্ত অপেক্ষা করতে হয়নি।','আরিফ হাসান','একাদশ শ্রেণি'],['কম ইন্টারনেটেও অ্যাপ দিব্যি চলে, আর ফোনের স্টোরেজও বেশি নেয় না।','সাদিয়া ইসলাম','এসএসসি পরীক্ষার্থী'],['বিসিএসের প্রিলির জন্য বিষয়ভিত্তিক প্র্যাকটিস জোন দারুণ কাজে লেগেছে। প্রগ্রেস রিপোর্ট দেখে বুঝেছি কোথায় সময় বেশি দিতে হবে।','মেহেদী হাসান','বিসিএস প্রস্তুতি',1],['স্ট্রিক ধরে রাখার নেশায় একদিনও পড়া বাদ দিইনি। ৪০ দিন পার হয়ে গেছে!','ফারিয়া আক্তার','নবম শ্রেণি'],['নোটিফিকেশনের রিমাইন্ডারে রোজ পরীক্ষা দেওয়ার অভ্যাস গড়ে উঠেছে। ছোট ছোট কুইজই বড় পরিবর্তন এনেছে।','রাকিব হোসেন','ব্যাংক জব প্রস্তুতি'],['ইংরেজি দক্ষতা কোর্সে গ্রামার আর স্পিকিং — দুটোই সহজ ভাষায় শেখানো হয়েছে।','তানিয়া সুলতানা','অষ্টম শ্রেণি'],['অভিভাবক হিসেবে সন্তানের অগ্রগতি রিপোর্টে পরিষ্কার দেখতে পাই। আর ওর পড়ায় আগ্রহও বেড়েছে।','শাহিনা বেগম','অভিভাবক'],['ফুল মডেল টেস্টের ফলাফল সাথে সাথে পাই বলে ভুলগুলো সেদিনই ঠিক করে ফেলতে পারি।','ইমরান কবির','এইচএসসি ২০২৬',1],['পড়াশোনাকে যে এত মজার করা যায়, ভাবিনি। ব্যাজ জেতার আনন্দে পড়তে বসি।','মাহিয়া রহমান','ষষ্ঠ শ্রেণি'],['মেডিকেলের প্রস্তুতিতে প্রশ্নব্যাংকের বিশাল সংগ্রহ পেয়েছি, সাথে ব্যাখ্যাও।','সাকিব আহমেদ','মেডিকেল ভর্তি']];
+  function rcard(r){return '<div class="gl rc'+(r[3]?' big':'')+'"><span class="qm">”</span><div class="stars">★★★★★</div><p>'+r[0]+'</p><div class="who"><i>'+r[1].charAt(0)+'</i><div><b>'+r[1]+'</b><small>'+r[2]+'</small></div></div></div>'}
+  function row(id,a){var h=a.map(rcard).join('');document.getElementById(id).innerHTML=h+h}
+  row('r1',R.slice(0,6));row('r2',R.slice(6));
+  function cnt(t){var n=t.querySelector('[data-count]');if(!n)return;var to=+n.dataset.count,st=null;
+    function f(ts){st=st||ts;var k=Math.min((ts-st)/2000,1),v=Math.round(to*(1-Math.pow(1-k,3)));
+      n.textContent=String(v).replace(/\d/g,function(c){return bnd[c]})+'%';if(k<1)requestAnimationFrame(f)}
+    requestAnimationFrame(f)}
+  var all=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');cnt(e.target);io.unobserve(e.target)}})},{threshold:.15});all.forEach(function(n){io.observe(n)})}else{all.forEach(function(n){n.classList.add('in')})}
+  document.querySelectorAll('.gl').forEach(function(g){g.addEventListener('pointermove',function(e){var r=g.getBoundingClientRect();g.style.setProperty('--mx',(e.clientX-r.left)+'px');g.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+})();
+</script>
+</body>
+</html>
